@@ -4,7 +4,7 @@ name: learn-github-actions
 on:
   push:
     branches:
-      - main
+      - master
   workflow_dispatch: # habilitar o botão "Run workflow" no Github Actions
 
 jobs:
