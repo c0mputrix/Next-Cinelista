@@ -22,7 +22,7 @@ jobs:
           node-version: '24'
 
       - name: Instalação das dependências
-        run: npm install -g bats
+        run: npm ci
 
       - name: Rodar o build
         run: npm run build
