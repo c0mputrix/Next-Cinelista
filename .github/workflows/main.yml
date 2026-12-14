@@ -1,28 +1,28 @@
-#Nome do workflow, apareCE na "Actions"   
+#Nome do workflow, aparece na "Actions"
 name: learn-github-actions
 #Definir quando o pipeline será disparado
-on: 
+on:
   push:
-      branches:
-        - main
-     workflor_dispatch: # habilitar o botão "Run workflow" no Github Actions   
-      
+    branches:
+      - main
+  workflow_dispatch: # habilitar o botão "Run workflow" no Github Actions
+
 jobs:
   # Primeiro Job: build
   build:
     runs-on: ubuntu-latest # Imagem da maquina usada no CI
-    
+
     steps:
       - name: Checkout do código
         uses: actions/checkout@v6
 
-        -name: Instalação do Node 
+      - name: Instalação do Node
         uses: actions/setup-node@v7
         with:
           node-version: '24'
-          
-      - name: Instalação das depêndencias
+
+      - name: Instalação das dependências
         run: npm install -g bats
-        
+
       - name: Rodar o build
         run: npm run build
