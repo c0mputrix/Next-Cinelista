@@ -84,7 +84,9 @@ const DetalheFilme = async ({ params }: Props) => {
               priority
             />
           ) : (
-            <div className={styles.detalhes__semPoster}>Poster indisponível</div>
+            <div className={styles.detalhes__semPoster}>
+              Poster indisponível
+            </div>
           )}
         </figure>
 

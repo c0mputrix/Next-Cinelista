@@ -42,7 +42,9 @@
   font-size: 0.95rem;
   font-weight: 500;
   color: var(--muted);
-  transition: color 0.2s, background-color 0.2s;
+  transition:
+    color 0.2s,
+    background-color 0.2s;
 }
 
 .header__nav a:hover {

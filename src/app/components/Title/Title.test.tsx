@@ -1,14 +1,13 @@
 import "@testing-library/jest-dom";
-import { render, screen } from '@testing-library/react';
-import Title from './index';
+import { render, screen } from "@testing-library/react";
+import Title from "./index";
 
-test ("renderiza o título corretamente", async () => {
-  
-    const titulo = "Título";
+test("renderiza o título corretamente", async () => {
+  const titulo = "Título";
 
-    render(<Title title={titulo} />);
+  render(<Title title={titulo} />);
 
-    const elemento = await screen.findByText(titulo);
+  const elemento = await screen.findByText(titulo);
 
-    expect(elemento).toBeInTheDocument();
+  expect(elemento).toBeInTheDocument();
 });

@@ -7,13 +7,11 @@ export default async function Home() {
   return (
     <>
       <Title title="Destaque" />
-      {
-        filmes && filmes.length > 0 ? (
-          <Grid filmes={filmes} />
-        ) : (
-          <p className="text-center text-gray-500">Nenhum filme encontrado</p>
-        )
-      }
+      {filmes && filmes.length > 0 ? (
+        <Grid filmes={filmes} />
+      ) : (
+        <p className="text-center text-gray-500">Nenhum filme encontrado</p>
+      )}
     </>
   );
 }

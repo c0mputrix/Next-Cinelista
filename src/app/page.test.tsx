@@ -22,7 +22,6 @@ test("Exibe o título na página inicial corretamente", async () => {
 });
 
 test("Renderiza os filmes em destaque corretamente", async () => {
-
   (getTrendingMovies as jest.Mock).mockResolvedValue([
     {
       id: 1,
@@ -30,14 +29,14 @@ test("Renderiza os filmes em destaque corretamente", async () => {
       overview: "Resumo teste",
       poster_path: "public/next.svg",
       vote_average: 8.0,
-    }
+    },
   ]);
 
   //Renderiza a página (internamente chama a função getTrendingMovies)
   render(await Home());
   //Verificar se o título renderizado aparece na tela
   expect(await screen.findByText("Filme teste")).toBeInTheDocument();
-});  
+});
 
 test("Exibir uma mensagem quando não houver filmes disponíveis", async () => {
   (getTrendingMovies as jest.Mock).mockResolvedValue([]);
